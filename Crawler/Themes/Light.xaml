@@ -1,0 +1,50 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="AppBackgroundColor">#F6F2EA</Color>
+    <Color x:Key="AppBackgroundTintColor">#E9EFF6</Color>
+    <Color x:Key="ShellBackdropColor">#FBF7F1</Color>
+    <Color x:Key="SurfaceColor">#FFFDF9</Color>
+    <Color x:Key="SurfaceRaisedColor">#F4EEE4</Color>
+    <Color x:Key="SurfaceAltColor">#E7EDF6</Color>
+    <Color x:Key="SidebarColor">#1A2535</Color>
+    <Color x:Key="SidebarAccentColor">#24384F</Color>
+    <Color x:Key="BorderColor">#D8D2C7</Color>
+    <Color x:Key="AccentColor">#C2410C</Color>
+    <Color x:Key="AccentStrongColor">#EA580C</Color>
+    <Color x:Key="AccentSoftColor">#FDE7D8</Color>
+    <Color x:Key="InfoColor">#0284C7</Color>
+    <Color x:Key="TextColor">#182433</Color>
+    <Color x:Key="MutedTextColor">#617286</Color>
+    <Color x:Key="SubtleTextColor">#8491A1</Color>
+    <Color x:Key="DangerColor">#DC2626</Color>
+    <Color x:Key="SuccessColor">#059669</Color>
+    <Color x:Key="WarningColor">#D97706</Color>
+
+    <LinearGradientBrush x:Key="AppBackgroundBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="{StaticResource AppBackgroundColor}" Offset="0" />
+        <GradientStop Color="{StaticResource AppBackgroundTintColor}" Offset="0.52" />
+        <GradientStop Color="#F8FAFC" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="ShellBackdropBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="{StaticResource ShellBackdropColor}" Offset="0" />
+        <GradientStop Color="#F2EBE2" Offset="1" />
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="SurfaceBrush" Color="{StaticResource SurfaceColor}" />
+    <SolidColorBrush x:Key="SurfaceRaisedBrush" Color="{StaticResource SurfaceRaisedColor}" />
+    <SolidColorBrush x:Key="SurfaceAltBrush" Color="{StaticResource SurfaceAltColor}" />
+    <SolidColorBrush x:Key="SidebarBrush" Color="{StaticResource SidebarColor}" />
+    <SolidColorBrush x:Key="SidebarAccentBrush" Color="{StaticResource SidebarAccentColor}" />
+    <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}" />
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}" />
+    <SolidColorBrush x:Key="AccentStrongBrush" Color="{StaticResource AccentStrongColor}" />
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="{StaticResource AccentSoftColor}" />
+    <SolidColorBrush x:Key="InfoBrush" Color="{StaticResource InfoColor}" />
+    <SolidColorBrush x:Key="TextBrush" Color="{StaticResource TextColor}" />
+    <SolidColorBrush x:Key="MutedTextBrush" Color="{StaticResource MutedTextColor}" />
+    <SolidColorBrush x:Key="SubtleTextBrush" Color="{StaticResource SubtleTextColor}" />
+    <SolidColorBrush x:Key="DangerBrush" Color="{StaticResource DangerColor}" />
+    <SolidColorBrush x:Key="SuccessBrush" Color="{StaticResource SuccessColor}" />
+    <SolidColorBrush x:Key="WarningBrush" Color="{StaticResource WarningColor}" />
+</ResourceDictionary>
